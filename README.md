@@ -51,3 +51,7 @@ Tu peux répondre « décide pour moi » à tout moment.
 Rédigé à partir d'idées vues dans [director](https://github.com/hoodini/ai-agents-skills), [video-director](https://github.com/sidgaikwad/skills), [film-director](https://github.com/nocodehack/film-director), [visual-skills](https://github.com/smixs/visual-skills) et [cinematic-skills](https://github.com/AustinZ21/cinematic-skills). Aucun code ni texte n'en est repris.
 
 Créé par **Disiz Yyov (AyGPT)** avec Claude. Ce projet n'est affilié ni à Anthropic ni à la Blender Foundation.
+
+## Licence
+
+[MIT](LICENSE) : tu peux utiliser, modifier et partager ce skill, même pour un usage commercial, en gardant la mention de l'auteur.
