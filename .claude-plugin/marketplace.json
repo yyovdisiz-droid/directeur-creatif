@@ -1,0 +1,14 @@
+{
+  "name": "aygpt",
+  "description": "Les plugins Claude de Disiz Yyov (AyGPT).",
+  "owner": {
+    "name": "Disiz Yyov (AyGPT)"
+  },
+  "plugins": [
+    {
+      "name": "directeur-creatif",
+      "source": "./",
+      "description": "Directeur créatif et producteur vidéo pour Claude : il pose les questions, propose des styles, écrit le storyboard, puis crée la vidéo."
+    }
+  ]
+}

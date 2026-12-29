@@ -1,0 +1,7 @@
+__pycache__/
+exr/
+stills/
+png/
+*.wav
+*.mp4
+.DS_Store

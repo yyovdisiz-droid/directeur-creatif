@@ -1,0 +1,9 @@
+{
+  "name": "directeur-creatif",
+  "description": "Directeur créatif et producteur vidéo pour Claude : il pose les questions, propose des styles, écrit le storyboard, puis crée la vidéo.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Disiz Yyov (AyGPT)"
+  },
+  "homepage": "https://github.com/yyovdisiz-droid/directeur-creatif"
+}

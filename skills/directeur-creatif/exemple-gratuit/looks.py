@@ -1,0 +1,1 @@
+L={'s1':dict(bloom=.22),'s2':dict(bloom=.2,fog=(.035,.085,.15),foga=.8,anam=.018),'s4':dict(bloom=.2,exp=1.1),'s6':dict(bloom=.2,fog=(.007,.014,.032),foga=.9),'s7':dict(bloom=.22),'s8':dict(bloom=.2)}
