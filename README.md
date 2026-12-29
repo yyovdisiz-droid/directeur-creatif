@@ -27,7 +27,7 @@ Tu peux répondre « décide pour moi » à tout moment.
 
 ### Dans l'application Claude
 
-1. Télécharge `directeur-creatif.zip` depuis la [dernière version](https://github.com/yyovdisiz-droid/directeur-creatif/releases/latest).
+1. Télécharge [directeur-creatif.zip](https://github.com/yyovdisiz-droid/directeur-creatif/raw/main/directeur-creatif.zip).
 2. Ajoute ce fichier dans tes skills, depuis les réglages de Claude.
 
 ## Utiliser
